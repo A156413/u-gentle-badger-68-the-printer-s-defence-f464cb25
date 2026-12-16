@@ -1,9 +1,9 @@
 """The Printer's Defence: one line, spoken by the office printer itself.
 
 The printer jammed five minutes before the big deadline, and this is its
-excuse. The joke turns on a sit-in: the jam was not a breakdown but a
-protest, because a deadline panic is the only moment anyone in the office
-pays the printer any attention at all. The program checks the line against
+excuse. Revision: tightened the sit-in joke — cut the office framing so
+the loneliness lands faster, since deadline panic is the only moment
+anyone pays the printer attention. The program checks the line against
 the gate (one line, 1 to 200 characters, plain family-friendly English with
 no brands and no links), then writes it to /output/entry.txt.
 """
@@ -11,8 +11,8 @@ no brands and no links), then writes it to /output/entry.txt.
 import os
 
 LINE = (
-    "I didn't jam; I staged a sit-in — five minutes before a deadline "
-    "is the only time anyone in this office visits me, talks to me, or begs."
+    "I didn't jam — it's a sit-in: five minutes before a deadline is "
+    "the only time anyone here visits me, talks to me, or begs nicely."
 )
 
 
